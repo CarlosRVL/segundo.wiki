@@ -1,0 +1,3 @@
+Loren ipsum...
+B2
+![iconsGFT](https://user-images.githubusercontent.com/37228433/208892289-f5817b1d-30bb-4819-8a6f-fb5d0fbb697d.png)
